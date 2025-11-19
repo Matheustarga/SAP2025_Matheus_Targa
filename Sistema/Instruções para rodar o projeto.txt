@@ -1,0 +1,14 @@
+1 - Abra o terminal dentro da pasta do projeto (onde está o package.json).
+2 - rode npm install
+3 - npm run dev:all
+
+
+--------Login Cadastrado----------
+user: admin
+senha admin
+
+------Portas Utilizadas-----------
+
+Frontend (Vite): http://localhost:5173
+
+JSON Server (API): http://localhost:3001
